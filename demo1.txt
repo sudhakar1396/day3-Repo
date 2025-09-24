@@ -4,3 +4,4 @@ Adding the third commit
 Adding the fourth commit
 Adding the second commit
 Adding the 3rd commit
+Adding the fourth commit
