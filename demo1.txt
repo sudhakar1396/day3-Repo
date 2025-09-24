@@ -1,0 +1,3 @@
+Day 3 of GIT
+Adding the second commit
+Adding the third commit
